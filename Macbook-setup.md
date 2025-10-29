@@ -14,8 +14,8 @@
 *     echo >> /Users/prafullshukla/.zprofile
 *     echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/prafullshukla/.zprofile
 *     eval "$(/opt/homebrew/bin/brew shellenv)"
-* to get started
-* Run brew help
+* To get started
+*     brew help
 * Further documentation:
 *     https://docs.brew.sh
 
