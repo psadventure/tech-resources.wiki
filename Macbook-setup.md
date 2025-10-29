@@ -110,17 +110,16 @@ Now run  ~ % conda env list
 base                   /opt/homebrew/anaconda3
 langgraph_env          /opt/homebrew/anaconda3/envs/langgraph_env
 
- ~ % conda activate
+ ### to activate the base environment
+*     conda activate
 
-(base) prafullshukla@macbookpro ~ % python -V     
+ python -V     
 Python 3.12.7
 
-(base) prafullshukla@macbookpro ~ % conda deactivate
+*  to deactivate the base env
+  conda deactivate
 
-************ Updating python in conda environment  ****************
 
- conda activate
-conda update python
 
 
 
