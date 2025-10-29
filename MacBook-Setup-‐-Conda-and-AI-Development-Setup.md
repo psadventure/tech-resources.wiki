@@ -182,6 +182,6 @@ pip install pinecone datasets sentence-transformers
 ### Resources
 
 - [Sample Datasets (HuggingFace FineWeb)](https://huggingface.co/datasets/HuggingFaceFW/fineweb)
-- [SentenceTransformers Documentation](https://www.sbert.net)
+- [SentenceTransformers Documentation](https://www.sbert.net) we can use pre-trained models from the given list in this site
 
 ---
