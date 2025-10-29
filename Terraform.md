@@ -9,9 +9,9 @@ It allows you to define, provision, and manage cloud infrastructure using declar
 
 ---
 [Install Terraform ](https://developer.hashicorp.com/terraform/install)
-* brew tap hashicorp/tap
-brew install hashicorp/tap/terraform
-* terraform -version 
+*   brew tap hashicorp/tap
+*   brew install hashicorp/tap/terraform
+*   terraform -version 
 
 ## 🧭 Project Setup
 
