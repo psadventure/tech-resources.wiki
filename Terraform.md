@@ -8,6 +8,7 @@ It allows you to define, provision, and manage cloud infrastructure using declar
 🔗 **Official Documentation:** [Terraform Introduction](https://developer.hashicorp.com/terraform/intro)
 
 ---
+[Install Terraform ](https://developer.hashicorp.com/terraform/install)
 
 ## 🧭 Project Setup
 
