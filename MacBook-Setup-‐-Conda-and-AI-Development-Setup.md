@@ -1,5 +1,6 @@
 ##  Conda and AI Development Setup (Extended)
 
+### to deactivate the env
 ```bash
 (base)  % conda deactivate
 ```
@@ -17,7 +18,7 @@ conda create -n IOS_ENV python=3.12.7
 conda create -n IOS_ENV  # This won’t do anything, as python is not supplied
 ```
 
-Environment can be created directly from terminal — conda activate not needed.
+#### Environment can be created directly from terminal — conda activate not needed.
 
 ```bash
 conda create -n AI_DEV_ENV python=3.12.7
@@ -67,7 +68,7 @@ Any Streamlit app can be deployed to the community cloud if it’s in a public G
 
 ---
 
-## 9. Installing Modules (LangChain, FAISS, etc.)
+##  Installing Modules (LangChain, FAISS, etc.)
 
 Check active Conda environment:
 
@@ -93,9 +94,9 @@ pip install faiss-cpu
 pip install transformers torch clean-text datasets evaluate sentencepiece 'accelerate>=0.26.0'
 ```
 
-You can use either:
+#### You can use either:
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt  lets you install all the dependencies mentioned in the file in one go
 # or
 conda install fastapi uvicorn requests beautifulsoup4
 ```
@@ -104,7 +105,7 @@ Tokenizer reference: [OpenAI Tokenizer](https://platform.openai.com/tokenizer)
 
 ---
 
-## 10. Conda Environment Management
+##  Conda Environment Management
 
 ```bash
 conda create --name langchain_env
@@ -142,7 +143,7 @@ python -m examples/01_basic_usage_example.py
 
 ---
 
-## 12. Using OpenAI API Keys
+##  Using OpenAI API Keys
 
 Create `config.py` with your key:
 ```python
@@ -172,7 +173,7 @@ chat = ChatOpenAI(model="gpt-4o-mini", seed=365, temperature=0, max_completion_t
 
 ---
 
-## 13. Installing Vector & Dataset Tools
+##  Installing Vector & Dataset Tools
 
 ```bash
 pip install pinecone datasets sentence-transformers
