@@ -71,38 +71,38 @@ echo 'export PATH="/opt/homebrew/anaconda3/bin:$PATH"' >> ~/.zshrc
 *     source .zshrc 
 *    conda info
 
-      This would give the installed conda info
-       * * > >    conda info
+     *      This would give 
+        prafullshukla@macbookpro ~ % conda info
 
-* * > >      > active environment : None
-* * > > >             shell level : 0
-* * > > >        user config file : /Users/prafullshukla/.condarc
-* * > > >  populated config files : /opt/homebrew/anaconda3/.condarc
-* * > > >                           /Users/prafullshukla/.condarc
-* * > > >           conda version : 24.11.3
-* * > > >     conda-build version : 24.9.0
-* * > > >          python version : 3.12.7.final.0
-* * > > >                  solver : libmamba (default)
-* * > > >        virtual packages : __archspec=1=m1
-* * > > >                           __conda=24.11.3=0
-* * > > >                           __osx=15.6.1=0
-* * > > >                           __unix=0=0
-* * > > >        base environment : /opt/homebrew/anaconda3  (writable)
-* * > > >       conda av data dir : /opt/homebrew/anaconda3/etc/conda
-* * > > >   conda av metadata url : None
-* * > > >            channel URLs : https://repo.anaconda.com/pkgs/main/osx-arm64
-* * > > >                           https://repo.anaconda.com/pkgs/main/noarch
-* * > > >                           https://repo.anaconda.com/pkgs/r/osx-arm64
-* * > > >                           https://repo.anaconda.com/pkgs/r/noarch
-* * > > >           package cache : /opt/homebrew/anaconda3/pkgs
-* * > > >                           /Users/prafullshukla/.conda/pkgs
-* * > > >        envs directories : /opt/homebrew/anaconda3/envs
-* * > > >                           /Users/prafullshukla/.conda/envs
-* * > > >                platform : osx-arm64
-* * > > >              user-agent : conda/24.11.3 requests/2.32.3 CPython/3.12.7 Darwin/24.6.0 OSX/15.6.1 solver/libmamba conda-libmamba-solver/24.9.0 libmambapy/1.5.8 aau/0.4.4 s/31siLr5ZNFJOVbfHZ59PXA e/cIUwiPwC_yFoqdoz2B3Owg
-* * > > >                 UID:GID : 501:20
-* * > > >              netrc file : None
-* * > > >            offline mode : False
+     active environment : None
+            shell level : 0
+       user config file : /Users/prafullshukla/.condarc
+ populated config files : /opt/homebrew/anaconda3/.condarc
+                          /Users/prafullshukla/.condarc
+          conda version : 24.11.3
+    conda-build version : 24.9.0
+         python version : 3.12.7.final.0
+                 solver : libmamba (default)
+       virtual packages : __archspec=1=m1
+                          __conda=24.11.3=0
+                          __osx=15.6.1=0
+                          __unix=0=0
+       base environment : /opt/homebrew/anaconda3  (writable)
+      conda av data dir : /opt/homebrew/anaconda3/etc/conda
+  conda av metadata url : None
+           channel URLs : https://repo.anaconda.com/pkgs/main/osx-arm64
+                          https://repo.anaconda.com/pkgs/main/noarch
+                          https://repo.anaconda.com/pkgs/r/osx-arm64
+                          https://repo.anaconda.com/pkgs/r/noarch
+          package cache : /opt/homebrew/anaconda3/pkgs
+                          /Users/prafullshukla/.conda/pkgs
+       envs directories : /opt/homebrew/anaconda3/envs
+                          /Users/prafullshukla/.conda/envs
+               platform : osx-arm64
+             user-agent : conda/24.11.3 requests/2.32.3 CPython/3.12.7 Darwin/24.6.0 OSX/15.6.1 solver/libmamba conda-libmamba-solver/24.9.0 libmambapy/1.5.8 aau/0.4.4 s/31siLr5ZNFJOVbfHZ59PXA e/cIUwiPwC_yFoqdoz2B3Owg
+                UID:GID : 501:20
+             netrc file : None
+           offline mode : False
 
 ### to see all the environment  
 
