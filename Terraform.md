@@ -123,8 +123,8 @@ After typing yes, you’ll see:
 Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
 
 Outputs:
-RideUpdatesSNStopic = "arn:aws:sns:us-east-1:194526776151:FATcontroller"
-aws_dynamodb_table  = "arn:aws:dynamodb:us-east-1:194526776151:table/DDBtable"
+RideUpdatesSNStopic = "arn:aws:sns:us-east-1:12345678:FATcontroller"
+aws_dynamodb_table  = "arn:aws:dynamodb:us-east-1:12345678:table/DDBtable"
 
 🧹 Destroying the Infrastructure
 To remove all created resources:
