@@ -1,0 +1,1 @@
+# [Github repo](https://github.com/ashishps1/awesome-system-design-resources?tab=readme-ov-file)
