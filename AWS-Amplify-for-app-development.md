@@ -12,3 +12,5 @@ Please note :
         npx ampx sandbox
 * After starting Sandbox , start the app locally the way we do it 
         npm run dev 
+
+* [watch YouTube ](https://www.youtube.com/watch?v=7-7ugqAxgxI&list=PLwyXYwu8kL0wMalR9iXJIPfiMYWNFWQzx&index=6)
